@@ -4,8 +4,14 @@ ExtraProfessionTabs by [PixelCatt](https://github.com/PixelCattt). Original prog
 https://github.com/PixelCattt/ExtraProfessionTabs (v1.0.0, commit 76c05e2). Licensed under the Ethical Use Software License v1
 (LICENSE, unchanged).
 
-This fork bundles the two open pull requests on the original repository until they are merged there. If the original
+This fork bundles an open pull request on the original repository until it is merged there. If the original
 author releases a version with these fixes, use that one instead.
+
+## 1.0.2 (fork release)
+
+- Our own Skinning icon change (PixelCattt/ExtraProfessionTabs#1) is taken back out: #2 already fixes the same blank tab with
+  the same icon (`Interface\\Icons\\INV_Misc_Pelt_Wolf_01`), so this release is the original plus #2 only.
+- Version 1.0.2 in `ExtraProfessionTabs_Camelot.toc`.
 
 ## 1.0.1 (fork release)
 
